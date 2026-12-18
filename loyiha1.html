@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Maktab kalendari</title>
+<meta name="theme-color" content="#1f5c45">
+<meta name="claude:search" content="23 maktab kalendari. Oylik ko‘rinishda tadbirlarni qo‘shish, tahrirlash, o‘chirish va turi bo‘yicha saralash mumkin. A school events calendar in Uzbek.">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="loyiha1.css">
+</head>
+<body>
+<main id="menu">
+<canvas id="bg" aria-hidden="true"></canvas>
+<h1>Maktab kalendari</h1>
+<p>Kamoljonov Kamronbek</p>
+<button class="main" id="enter">Kalendarni ochish</button>
+<button id="quick">Tadbir qo‘shish</button>
+<div class="tools">
+<button id="dark"></button>
+<button id="setbtn">Sozlamalar</button>
+<a id="link" target="_blank" rel="noopener">Havola</a>
+</div>
+</main>
+<main id="app" hidden>
+<header>
+<h1>Maktab kalendari</h1>
+<div class="row">
+<button id="prev" aria-label="Oldingi oy">‹</button>
+<span id="title"></span>
+<button id="next" aria-label="Keyingi oy">›</button>
+<button id="now">Bugun</button>
+<button id="home">Bosh menyu</button>
+<button id="add" class="main">Tadbir qo‘shish</button>
+</div>
+</header>
+<div class="row filters" id="filters"></div>
+<div class="grid" id="grid"></div>
+<h2>Shu oydagi tadbirlar</h2>
+<div id="list"></div>
+</main>
+<dialog id="set">
+<form method="dialog" id="setform">
+<label>Havola nomi<input id="lname" maxlength="20" placeholder="Masalan: Telegram"></label>
+<label>Havola manzili<input id="lurl" type="url" pattern="https?://.+" placeholder="https://"></label>
+<label>Harakatlanuvchi fon<select id="anim"><option value="1">Yoqilgan</option><option value="0">O‘chirilgan</option></select></label>
+<div class="row"><button class="main">Saqlash</button><button type="button" id="setclose">Bekor qilish</button></div>
+</form>
+</dialog>
+<dialog id="dlg">
+<form method="dialog" id="form">
+<label>Tadbir nomi<input id="name" required maxlength="80"></label>
+<label>Sana<input id="date" type="date" required></label>
+<label>Vaqt<input id="time" type="time"></label>
+<label>Turi<select id="type"></select></label>
+<label>Joy yoki izoh<textarea id="note" rows="2" maxlength="300"></textarea></label>
+<div class="row"><button class="main">Saqlash</button><button type="button" id="cancel">Bekor qilish</button><button type="button" id="del">O‘chirish</button></div>
+</form>
+</dialog>
+<script src="loyiha1.js"></script>
+</body>
+</html>
